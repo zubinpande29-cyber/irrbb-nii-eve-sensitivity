@@ -1,0 +1,7 @@
+scenario,dEVE_$M,dEVE_%T1,dNII12m_$M,dNII_%T1
+Parallel up,-189.319,-21.035,0.657,0.073
+Parallel down,167.758,18.64,-1.551,-0.172
+Steepener,60.703,6.745,4.661,0.518
+Flattener,-108.028,-12.003,-4.587,-0.51
+Short rate up,-165.513,-18.39,-3.686,-0.41
+Short rate down,175.841,19.538,3.672,0.408
